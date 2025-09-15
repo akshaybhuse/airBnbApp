@@ -38,4 +38,10 @@ public class Hotel {
     @UpdateTimestamp
     private LocalDateTime updatedAt;
 
+    @Embedded
+    private HotelContactInfo contactInfo;// this will become "contact_info_address" nd "contact_info_phone_number" etc.
+
+    @Column(nullable = false)
+    private Boolean active;
+
 }
